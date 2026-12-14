@@ -141,7 +141,13 @@ Coin Drop follows a lightweight client-side architecture built with vanilla HTML
 
 The application separates expense processing, Plinko animation, browser-based data persistence and dashboard visualization.
 
-\<p align="center">   \<img     src="docs/coin-drop-architecture.png"     alt="Coin Drop technical architecture diagram"     width="100%"   /> \</p>
+<p align="center">
+  <img
+    src="./docs/coin-drop-architecture.png"
+    alt="Coin Drop System Architecture"
+    width="100%"
+  />
+</p>
 
 ### Architecture flow
 
