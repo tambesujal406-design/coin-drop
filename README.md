@@ -1,49 +1,172 @@
-# Coin Drop
+# 🪙 Coin Drop
 
-An expense tracker where every expense is a coin. Type `120 chai with friends`, press **Drop it**, and watch the coin bounce down a Plinko board into the Food bin.
+### Every expense has a landing place.
 
-![Coin Drop on desktop](docs/screenshot-desktop.png)
+An expense tracker where your money doesn't disappear into boring spreadsheets.
 
-**Live demo:** https://tambesujal406-design.github.io/coin-drop/
+Type an expense. Drop the coin. Watch it bounce through a Plinko board and land in the right category.
 
-![Dropping an expense](docs/demo.gif)
+**[🚀 Try Coin Drop Live](https://tambesujal406-design.github.io/coin-drop/)**
 
-## What it does
-
-- **One-line quick add.** Amount first, then what it was for. Words like chai, metro, rent or movie pick the category for you, and "yesterday" sets the date. A row of chips lets you override the category.
-- **Plinko drop board.** Each expense becomes a coin that bounces down a peg board. The route is random, but the coin always lands in the right category bin. The stack in each bin shows that category's share of the month.
-- **Budget meter.** A striped meter with a marker for where an even spending pace would be today, plus an "Under pace", "Ahead of pace" or "Over budget" label.
-- **Jars.** Tap a jar, or a bin on the board, to filter the transaction list to that category.
-- **Six-month chart.** Stacked bars split by category. Tap a month to open it.
-- **Transactions.** Grouped by day, with delete and undo, and a button that copies everything as CSV.
-- **Currencies and themes.** INR, USD, EUR and GBP. Light theme, works from phone to desktop, and respects the reduced-motion setting.
-
-<p>
-  <img src="docs/screenshot-phone-1.png" alt="Coin Drop on a phone" width="260">
-  <img src="docs/screenshot-phone-2.png" alt="A coin dropping on a phone" width="260">
+<p align="center">
+  <img src="docs/screenshot-desktop.png" width="100%" alt="Coin Drop desktop interface" />
 </p>
 
-## Run it
+<p align="center">
+  <a href="https://tambesujal406-design.github.io/coin-drop/"><strong>LIVE DEMO ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="#-features">Features</a>
+  &nbsp; · &nbsp;
+  <a href="#-getting-started">Getting Started</a>
+</p>
 
-It is a single file with no build step and no dependencies. Open `index.html` in a browser.
+---
 
-Fonts load from Google Fonts. Offline, the page falls back to system fonts.
+## 🎬 See it in action
 
-Entries are saved in your browser (localStorage) on the device you use. A first visit shows example data until you add your first expense.
+<p align="center">
+  <img src="docs/demo.gif" width="100%" alt="An expense coin dropping through the Plinko board" />
+</p>
 
-## Publish it with GitHub Pages
+## 💡 The idea
 
-1. Push this folder to a GitHub repository.
-2. Open **Settings**, then **Pages**, and choose **Deploy from a branch** with `main` and the `/ (root)` folder.
-3. After a minute the site is live at `https://<your-username>.github.io/<repo-name>/`.
+Most expense trackers turn your spending into rows and columns.
 
-## About this project
+**Coin Drop turns every expense into a physical-looking experience.**
 
-Built with AI assistance. I directed the design and iterated on it until it felt right.
+Instead of simply adding `₹120 – Food`, you type `120 chai with friends`, press **Drop it**, and watch a coin travel through a Plinko board into its category.
 
-## How it works
+Your spending becomes something you can actually see.
 
-- Plain HTML, CSS and JavaScript. The board is drawn on a `<canvas>`.
-- **Coin paths.** The board has alternating rows of pegs, offset by half a bin. Each coin takes a random walk of half-bin steps, constrained so it finishes in the centre of its target bin. Pegs flash when a coin hits them.
-- **Quick-add parser.** A regular expression finds the amount (supports currency symbols, commas and a `k` suffix). A keyword table maps the remaining words to a category.
-- **Fonts.** Unbounded, DM Sans and DM Mono from Google Fonts (SIL Open Font License).
+## ✨ Features
+
+| Feature | What it does |
+|---|---|
+| 🪙 One-line quick add | Enter an amount and description in a single line. |
+| 🎯 Smart categorization | Keywords like chai, metro, rent and movie help identify the category. |
+| 🎲 Plinko board | Coins bounce through pegs before reaching their designated category bins. |
+| 🫙 Category jars | Select a jar or board bin to filter transactions. |
+| 📊 Six-month overview | Explore stacked monthly spending charts by category. |
+| 💰 Budget meter | Track your spending pace with visual indicators. |
+| 🧾 Transaction history | View transactions grouped by day, delete entries and undo deletions. |
+| 📁 CSV export | Copy your transactions as CSV. |
+| 🌍 Multiple currencies | Supports INR, USD, EUR and GBP. |
+| 📱 Responsive interface | Designed for phones and desktop screens. |
+
+## 📸 Screenshots
+
+### Desktop experience
+
+<p align="center">
+  <img src="docs/screenshot-desktop.png" width="100%" alt="Coin Drop desktop screenshot" />
+</p>
+
+### Mobile experience
+
+<p align="center">
+  <img src="docs/screenshot-phone-1.png" width="48%" alt="Coin Drop mobile screenshot one" />
+  &nbsp;
+  <img src="docs/screenshot-phone-2.png" width="48%" alt="Coin Drop mobile screenshot two" />
+</p>
+
+## ⚙️ How it works
+
+Coin Drop combines a lightweight expense parser with a canvas-based Plinko visualization.
+
+**1. Add an expense**
+
+Enter an amount followed by its description.
+
+Example:
+`120 chai with friends`
+
+**2. Identify the category**
+
+A keyword-based parser identifies the likely category. You can override it using the category chips.
+
+**3. Drop the coin**
+
+The application creates a coin and animates its journey through the Plinko board.
+
+**4. Land in the correct bin**
+
+The coin takes a randomized path while remaining constrained to finish in its assigned category.
+
+**5. Explore your spending**
+
+Use category jars, transaction history and the six-month chart to understand where your money goes.
+
+## 🛠️ Built with
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Interface and animations |
+| Vanilla JavaScript | Application logic |
+| HTML Canvas | Plinko board rendering |
+| LocalStorage | Browser-based expense persistence |
+| Google Fonts | Typography |
+
+No frameworks. No build tools. No external JavaScript libraries.
+
+## 🚀 Getting Started
+
+Coin Drop is intentionally lightweight. It runs directly in your browser.
+
+**Option 1 — Run locally**
+
+```bash
+git clone https://github.com/tambesujal406-design/coin-drop.git
+
+cd coin-drop
+```
+
+Open `index.html` in your browser.
+
+**Option 2 — Try it online**
+
+Visit the live application:
+
+**https://tambesujal406-design.github.io/coin-drop/**
+
+## 🧠 Technical Highlights
+
+A few interesting implementation details:
+
+- **Canvas rendering:** The Plinko board and coin interactions are rendered using HTML Canvas.
+- **Randomized coin paths:** Coins follow randomized half-bin-step paths across alternating peg rows.
+- **Target-aware movement:** Coin paths are constrained so they finish in their assigned category bins.
+- **Quick-add parsing:** A regular expression identifies amounts, including currency symbols, commas and `k` suffixes.
+- **Keyword categorization:** A keyword table maps expense descriptions to categories.
+- **Local persistence:** Expenses are stored using browser LocalStorage.
+
+## 🔒 Data and Privacy
+
+- Expense entries are stored locally in your browser using LocalStorage.
+- Your entries stay on the device and browser where you created them.
+- A fresh visit displays example data until you add your first expense.
+- Google Fonts are loaded externally, with system-font fallbacks when offline.
+
+## 📱 Compatibility
+
+- Desktop browsers
+- Mobile browsers
+- Reduced-motion preferences are respected.
+
+## 👨‍💻 About the Project
+
+Coin Drop was built with AI assistance.
+
+I directed the design, explored different approaches and went through multiple iterations until the experience felt right.
+
+The goal was simple: **make an everyday utility feel unexpectedly fun.**
+
+---
+
+<p align="center">
+  <strong>🪙 Your money. Your moves. Your landing places.</strong>
+  <br/>
+  <a href="https://tambesujal406-design.github.io/coin-drop/">Experience Coin Drop ↗</a>
+  <br/><br/>
+  Made with curiosity by <a href="https://github.com/tambesujal406-design">Sujal Tambe</a>
+</p>
