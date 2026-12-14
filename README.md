@@ -135,6 +135,23 @@ Open `index.html` in your browser.
 Visit the live application:
 
 **https://tambesujal406-design.github.io/coin-drop/**
+## 🏗️ System Architecture
+
+Coin Drop follows a lightweight client-side architecture built with vanilla HTML, CSS and JavaScript.
+
+The application separates expense processing, Plinko animation, browser-based data persistence and dashboard visualization.
+
+\<p align="center">   \<img     src="docs/coin-drop-architecture.png"     alt="Coin Drop technical architecture diagram"     width="100%"   /> \</p>
+
+### Architecture flow
+
+1. **User Input:** Enter an expense amount and description.
+2. **Expense Parser:** Extract the amount and description.
+3. **Category Detection:** Identify the likely expense category using keyword matching.
+4. **Plinko Engine:** Generate a randomized coin path toward the assigned category.
+5. **Canvas Rendering:** Display the board, pegs and animated coins.
+6. **LocalStorage:** Persist expense records in the browser.
+7. **Dashboard:** Display category jars, transaction history, budget meter and monthly spending charts.
 
 ## 🧠 Technical Highlights
 
