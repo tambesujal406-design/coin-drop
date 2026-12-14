@@ -143,7 +143,7 @@ The application separates expense processing, Plinko animation, browser-based da
 
 <p align="center">
   <img
-    src="./docs/coin-drop-architecture.png"
+    src="./coin-drop-architecture.png"
     alt="Coin Drop System Architecture"
     width="100%"
   />
