@@ -1,3 +1,10 @@
+<p align="center">
+  <img
+    src="docs/coin-drop-banner.png"
+    alt="Coin Drop - Every expense has a landing place"
+    width="100%"
+  />
+</p>
 # 🪙 Coin Drop
 
 ### Every expense has a landing place.
